@@ -8,6 +8,7 @@
 [![DOI](https://img.shields.io/badge/DOI-10.1007%2Fs43681--026--01322--w-1f6feb)](https://doi.org/10.1007/s43681-026-01322-w)
 ![Published](https://img.shields.io/badge/Published-26%20August%202026-2ea44f)
 ![Topic](https://img.shields.io/badge/Topic-Explainable%20AI-6f42c1)
+![Language](https://img.shields.io/badge/Language-Python-3776AB?logo=python&logoColor=white)
 
 **[Read the paper on Springer](https://link.springer.com/article/10.1007/s43681-026-01322-w)** · [Method](#proposed-method) · [Results](#results) · [Explanation](#the-explanation-learned-coefficients) · [Robustness](#robustness) · [Cite](#citation)
 
@@ -279,7 +280,7 @@ These are random stress tests. They do not measure resistance to gradient-based 
 | Gradient Boosting | `n_estimators`: 100, 200 · `learning_rate`: 0.05, 0.1, 0.2 · `max_depth`: 3, 5, 7 | |
 | Random Forest | `n_estimators`: 100, 200 · `max_depth`: 10, 20, None · `min_samples_split`: 2, 5 | |
 
-All models use `random_state=42`. Experiments ran on CPU only.
+**Language:** Python. All models use `random_state=42`, and experiments ran on CPU only.
 
 ## Datasets
 
@@ -315,6 +316,12 @@ All models use `random_state=42`. Experiments ran on CPU only.
 ```
 
 ## Full paper
+
+<p align="center">
+  <a href="https://link.springer.com/article/10.1007/s43681-026-01322-w">
+    <img src="assets/springer-article-page.jpg" alt="Article page on Springer Nature Link: A structurally sparse and robust XAI framework, AI and Ethics, volume 6, article 481 (2026)" width="100%">
+  </a>
+</p>
 
 The article is available on the publisher's site:
 **[link.springer.com/article/10.1007/s43681-026-01322-w](https://link.springer.com/article/10.1007/s43681-026-01322-w)**
