@@ -1,0 +1,46 @@
+dataset,feature,coefficient
+German Credit,No checking account,-0.7182
+German Credit,Credit history: critical / other credits,-0.3235
+German Credit,Purpose: used car,-0.3214
+German Credit,Credit amount,+0.3115
+German Credit,Duration,+0.2948
+German Credit,No other installment plans,-0.2888
+German Credit,Savings: unknown / none,-0.2810
+German Credit,Installment rate,+0.2760
+German Credit,Personal status: single male,-0.2395
+German Credit,Savings: 1000 DM or more,-0.2342
+German Credit,Purpose: radio / television,-0.2272
+German Credit,Property: unknown / none,+0.1834
+German Credit,Not a foreign worker,-0.1789
+German Credit,Employed 4–7 years,-0.1649
+German Credit,Housing: own,-0.1499
+Australian Credit,A8 = 1,+1.6718
+Australian Credit,A9 = 1,+0.5475
+Australian Credit,A12 = 3,+0.2533
+Australian Credit,A14,+0.2345
+Australian Credit,A5 = 14,+0.1964
+Australian Credit,A4 = 2,+0.1906
+Australian Credit,A7 = 0.5,-0.1689
+Australian Credit,A5 = 13,+0.1520
+Australian Credit,A4 = 3,+0.1349
+Australian Credit,A7 = 2.165,+0.1152
+Australian Credit,A10 = 2,-0.1065
+Australian Credit,A7 = 0.04,+0.1056
+Australian Credit,A7 = 2.46,+0.1050
+Australian Credit,A7 = 6.75,-0.0920
+Australian Credit,A7 = 11.5,-0.0900
+Taiwan Credit Card Default,Education: university,+1.2220
+Taiwan Credit Card Default,Education: graduate school,+1.1907
+Taiwan Credit Card Default,"Payment consistency (std, last 3 payments)",+0.9682
+Taiwan Credit Card Default,Education: high school,+0.8984
+Taiwan Credit Card Default,PAY_AMT2,-0.8411
+Taiwan Credit Card Default,PAY_AMT1,-0.6506
+Taiwan Credit Card Default,Marital status: married,+0.5704
+Taiwan Credit Card Default,PAY_AMT3,-0.5505
+Taiwan Credit Card Default,Marital status: single,+0.4858
+Taiwan Credit Card Default,Max payment delay,+0.4579
+Taiwan Credit Card Default,PAY_0,+0.3320
+Taiwan Credit Card Default,"Utilization, month 1",-0.3281
+Taiwan Credit Card Default,BILL_AMT3,+0.1519
+Taiwan Credit Card Default,Average utilization,+0.1426
+Taiwan Credit Card Default,Credit limit,-0.1387

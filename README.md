@@ -282,6 +282,21 @@ These are random stress tests. They do not measure resistance to gradient-based 
 
 **Language:** Python. All models use `random_state=42`, and experiments ran on CPU only.
 
+## Repository contents
+
+| Path | Contents |
+|:--|:--|
+| [`results/`](results) | Reported cross-validation scores and top SparseLR coefficients as CSV |
+| [`scripts/plot_results.py`](scripts/plot_results.py) | Python script that draws the AUC and coefficient charts from those files |
+| [`assets/`](assets) | Figures used in this README |
+
+```bash
+pip install -r requirements.txt
+python scripts/plot_results.py
+```
+
+The script plots the published results. It does not train the models.
+
 ## Datasets
 
 | Dataset | Setting | Source |
