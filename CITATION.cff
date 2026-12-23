@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the article below."
+title: "A structurally sparse and robust XAI framework"
+authors: &authors
+  - family-names: "NoorMohammadzadehMaleki"
+    given-names: "Deniz"
+  - family-names: "Baghaei Oskouei"
+    given-names: "Mahdi"
+  - family-names: "Taheri"
+    given-names: "Alireza"
+  - family-names: "Farhadi"
+    given-names: "Amirfarhad"
+  - family-names: "Zamanifar"
+    given-names: "Azadeh"
+preferred-citation:
+  type: article
+  title: "A structurally sparse and robust XAI framework"
+  authors: *authors
+  journal: "AI and Ethics"
+  volume: 6
+  issue: 5
+  start: 481
+  year: 2026
+  doi: "10.1007/s43681-026-01322-w"
